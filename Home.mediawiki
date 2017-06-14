@@ -1,8 +1,18 @@
+== About ==
+
 This is a simple application to track expenses, answering questions like: where did I spend my money?
 
-This is an ongoing-not-read-to-use-yet project.
+== Status ==
 
-This is a typical use:
+* This is an on-going-not-read-to-use-yet project.
+* CRUD operations working at most, but somethings to finish and bugs to fix.
+* No reports yet.
+* Future probable features: 
+** Tag entries and filter reports by tags.
+** Create entries templates.
+** Use Phonegap to run client on Android.
+
+== Typical Use ==
 
 * Create hierarchical accounts.
  Example:
@@ -39,3 +49,16 @@ This is a typical use:
  2 Credits ............................. $900.00
  2.01 Salary ........................... $900.00
  2.02 Weird rain of money in my yard ... $  0.00
+
+== Configuration ==
+
+* Edit FinancialControl.Launcher.exe.config to correct reference to index.html and to choose a port for the Web API.
+* Edit NHibernateConfiguration.xml to correct reference to nhibernate.cfg.xml.
+* Edit nhibernate.cfg.xml to choose where your database file will be generated.
+
+== Technical Stuff and Architecture ==
+
+Maybe i will write about it later.
+
+* Client: javascript, HTML5, AngularJS
+* Server: .NET 4.5, C#, self hosted WebAPI, Windows
