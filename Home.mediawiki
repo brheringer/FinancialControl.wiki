@@ -4,7 +4,7 @@ This is a simple application to track expenses, answering questions like: where 
 
 == Status ==
 
-* This is an on-going-not-read-to-use-yet project.
+* This is an on-going-not-ready-to-use-yet project.
 * CRUD operations working at most, but somethings to finish and bugs to fix.
 * No reports yet.
 * Future probable features: 
